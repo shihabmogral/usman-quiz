@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ഉസ്മാൻ (റ) – ക്വിസ് സാഹസികത</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#19264b;--muted:#65708c;--paper:#fff;--bg1:#e8f7ff;--bg2:#fff0f6;--purple:#7157e8;--blue:#2688e8;--green:#159b72;--red:#df4b65;--gold:#f3b72f}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:"Anek Malayalam","Noto Sans Malayalam","Nirmala UI",system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,var(--bg1),#f1edff 48%,var(--bg2));padding:20px}
+.wrap{max-width:850px;margin:0 auto}.hero{text-align:center;padding:20px 12px 14px}.mascot{font-size:42px;filter:drop-shadow(0 5px 4px #b7c3e8)}h1{font-size:clamp(1.55rem,4vw,2.35rem);margin:8px 0;color:#4333a5}.sub{color:var(--muted);margin:0 auto;max-width:600px;line-height:1.7}
+.card{background:rgba(255,255,255,.94);border:1px solid #ffffff;border-radius:26px;box-shadow:0 15px 45px rgba(64,69,130,.13);padding:clamp(18px,4vw,30px);margin:12px auto 22px}
+.topline{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}.pill{border-radius:999px;padding:8px 14px;font-weight:800;font-size:.9rem;background:#f0edff;color:#5b45c5}.score{background:#fff5d9;color:#8c6200}.progress{height:12px;background:#edf0fa;border-radius:99px;overflow:hidden;margin:16px 0 20px}.bar{height:100%;width:0;background:linear-gradient(90deg,#29c69b,#4c8cf5,#9270f3);border-radius:99px;transition:width .35s}
+.levels{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0 20px}.level{border-radius:13px;background:#f1f3fa;color:#8991a9;padding:10px 4px;text-align:center;font-size:.82rem;font-weight:800}.level.active{background:#e8e2ff;color:#5944c5;outline:2px solid #b8aaff}.level.done{background:#ddf8ee;color:#12815e}
+.qnum{font-weight:800;color:#765fe0;font-size:.95rem;margin-bottom:8px}.question{font-size:clamp(1.15rem,3vw,1.45rem);line-height:1.7;font-weight:800;margin:0 0 18px}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{border:2px solid #e8eaf4;background:#fff;border-radius:16px;padding:14px;text-align:left;display:flex;gap:12px;align-items:center;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;min-height:66px;transition:.18s}.option:hover:not(:disabled){border-color:#9b8cf4;background:#f8f6ff;transform:translateY(-2px)}.letter{flex:0 0 32px;height:32px;border-radius:10px;background:#f0edff;color:#654fd1;display:grid;place-items:center;font-weight:900}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#2ab487;background:#eafff6}.option.correct .letter{background:#2ab487;color:#fff}.option.wrong{border-color:#ed7185;background:#fff0f2}.option.wrong .letter{background:#ed7185;color:#fff}
+.feedback{display:none;margin-top:16px;border-radius:15px;padding:13px 15px;line-height:1.65;font-weight:700}.feedback.show{display:block}.feedback.good{background:#e7fbf3;color:#087651}.feedback.bad{background:#fff0f2;color:#b02f4b}.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap}.small{font-size:.88rem;color:var(--muted)}button.primary{border:0;border-radius:14px;padding:13px 22px;background:linear-gradient(100deg,#6955e7,#368ee9);color:#fff;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 7px 16px #7664dc44}button.primary:disabled{opacity:.4;cursor:not-allowed}.start{text-align:center;padding:20px 8px}.start p{line-height:1.8;color:var(--muted);max-width:620px;margin:10px auto 22px}.rules{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:16px 0}.rule{background:#f2f5ff;border-radius:12px;padding:9px 12px;font-weight:700;color:#4f5d8b;font-size:.9rem}.hidden{display:none!important}.center{text-align:center}.bigemoji{font-size:58px;margin:8px}.resulttitle{font-size:1.65rem;font-weight:900;margin:8px 0;color:#4435a6}.resulttext{line-height:1.8;color:var(--muted);max-width:560px;margin:8px auto 20px}.stars{font-size:25px;letter-spacing:5px;color:var(--gold)}.foot{text-align:center;color:#7b83a0;font-size:.82rem;padding:0 10px 16px}
+@media(max-width:560px){body{padding:10px}.options{grid-template-columns:1fr}.levels{gap:5px}.level{font-size:.72rem;padding:9px 2px}.card{border-radius:20px}.option{min-height:58px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero"><div class="mascot">🌟 📚 🌙</div><h1>ഉസ്മാൻ (റ) – ക്വിസ് സാഹസികത</h1><p class="sub">അറിവിന്റെ അഞ്ച് ലെവലുകൾ കടന്ന് വിജയിക്കൂ!</p></header>
+<main class="card">
+<section id="intro" class="start">
+  <div class="bigemoji">🏆</div>
+  <h2>ക്വിസിലേക്ക് സ്വാഗതം!</h2>
+  <p>ഉസ്മാൻ ഇബ്നു അഫ്ഫാൻ (റ) എന്ന പാഠഭാഗത്തെ അടിസ്ഥാനമാക്കിയുള്ള 25 ചോദ്യങ്ങളാണ് ഈ ക്വിസിലുള്ളത്. ഓരോ ശരിയുത്തരത്തിനും ഒരു പോയിന്റ് ലഭിക്കും.</p>
+  <div class="rules"><span class="rule">🎯 5 ലെവലുകൾ</span><span class="rule">❓ ഓരോ ലെവലിലും 5 ചോദ്യങ്ങൾ</span><span class="rule">⭐ ആകെ 25 പോയിന്റ്</span><span class="rule">❤️ ഒരു ലെവലിൽ 3 തെറ്റുകൾ = ഔട്ട്</span></div>
+  <button class="primary" id="startBtn">കളി തുടങ്ങാം 🚀</button>
+</section>
+<section id="game" class="hidden">
+  <div class="topline"><span class="pill" id="levelPill">ലെവൽ 1 / 5</span><span class="pill score">⭐ പോയിന്റ്: <b id="score">0</b></span><span class="pill" id="mistakes">❌ തെറ്റുകൾ: 0 / 3</span></div>
+  <div class="levels" id="levelTrack"><div class="level active">ലെവൽ 1</div><div class="level">ലെവൽ 2</div><div class="level">ലെവൽ 3</div><div class="level">ലെവൽ 4</div><div class="level">ലെവൽ 5</div></div>
+  <div class="topline"><span class="small" id="questionCount">ചോദ്യം 1 / 25</span><span class="small" id="levelCount">ഈ ലെവൽ: 1 / 5</span></div>
+  <div class="progress"><div class="bar" id="progressBar"></div></div>
+  <div class="qnum" id="qnum">ചോദ്യം 1</div><h2 class="question" id="question"></h2>
+  <div class="options" id="options"></div>
+  <div class="feedback" id="feedback" aria-live="polite"></div>
+  <div class="actions"><span class="small" id="statusText">ശരിയുത്തരം തിരഞ്ഞെടുത്തോളൂ.</span><button class="primary" id="nextBtn" disabled>അടുത്തത് →</button></div>
+</section>
+<section id="message" class="hidden center">
+  <div class="bigemoji" id="messageEmoji">🎉</div><div class="resulttitle" id="messageTitle"></div><p class="resulttext" id="messageText"></p><button class="primary" id="messageBtn">തുടരാം →</button>
+</section>
+<section id="end" class="hidden center">
+  <div class="bigemoji" id="endEmoji">🏆</div><div class="stars">★ ★ ★</div><div class="resulttitle" id="endTitle">അഭിനന്ദനങ്ങൾ!</div><p class="resulttext" id="endText"></p><button class="primary" id="restartBtn">വീണ്ടും കളിക്കാം 🔄</button>
+</section>
+</main>
+<div class="foot">പഠിക്കാം • കളിക്കാം • വിജയിക്കാം</div>
+</div>
+<script>
+const questions = [
+{q:"ഉസ്മാൻ ഇബ്നു അഫ്ഫാൻ (റ) ജനിച്ചത് എവിടെയാണ്?",o:["മദീനയിൽ","മക്കയിൽ","ത്വാഇഫിൽ","യമനിൽ"],a:1},
+{q:"ഉസ്മാൻ (റ) ഏത് ഗോത്രത്തിലാണ് ജനിച്ചത്?",o:["ഔസ്","ഖസ്റജ്","ഖുറൈശ്","സഖീഫ്"],a:2},
+{q:"ഉസ്മാൻ (റ) യുടെ പിതാവിന്റെ പേരെന്താണ്?",o:["അഫ്ഫാൻ","അബൂത്വാലിബ്","അബൂസുഫ്യാൻ","അബൂബക്കർ"],a:0},
+{q:"ഉസ്മാൻ (റ) യുടെ മാതാവിന്റെ പേരെന്താണ്?",o:["ആമിന","ഹലീമ","ഫാത്വിമ","അർവാ"],a:3},
+{q:"ഉസ്മാൻ (റ) ഇസ്‌ലാം സ്വീകരിച്ചത് ആരുടെ പ്രബോധന ഫലമായാണ്?",o:["ഉമർ (റ)","അബൂബക്കർ (റ)","അലി (റ)","അബൂഉബൈദ (റ)"],a:1},
+{q:"ഉസ്മാൻ (റ) ആദ്യം വിവാഹം ചെയ്തത് നബി ﷺ യുടെ ഏത് പുത്രിയെയാണ്?",o:["ഫാത്വിമ (റ)","സൈനബ് (റ)","റുഖിയ്യ (റ)","ഉമ്മുകുൽസൂം (റ)"],a:2},
+{q:"റുഖിയ്യ (റ) യുടെ മരണശേഷം ഉസ്മാൻ (റ) വിവാഹം ചെയ്തത് ആരെയാണ്?",o:["ഉമ്മുകുൽസൂം (റ)","ഫാത്വിമ (റ)","സൈനബ് (റ)","ആഇശ (റ)"],a:0},
+{q:"ഉസ്മാൻ (റ) വിന് ദുന്നൂറൈൻ (ذو النورين) എന്ന പേര് ലഭിക്കാൻ കാരണമെന്താണ്?",o:["രണ്ട് യുദ്ധങ്ങളിൽ വിജയിച്ചതിനാൽ","രണ്ട് രാജ്യങ്ങൾ ഭരിച്ചതിനാൽ","രണ്ട് ഹിജ്റകൾ നടത്തിയതിനാൽ","നബി ﷺ യുടെ രണ്ട് പുത്രിമാരെ വിവാഹം ചെയ്തതിനാൽ"],a:3},
+{q:"ഉസ്മാൻ (റ) യും ഭാര്യ റുഖിയ്യ (റ) യും ആദ്യമായി ഹിജ്റ പോയത് എങ്ങോട്ടായിരുന്നു?",o:["മദീന","അബ്സീനിയ","യമൻ","ശാം"],a:1},
+{q:"ഉസ്മാൻ (റ) ഏത് മേഖലയിലാണ് വലിയ സമ്പന്നനായിരുന്നത്?",o:["കൃഷി","കരകൗശലം","വ്യാപാരം","മത്സ്യബന്ധനം"],a:2},
+{q:"മദീനയിലെ മുസ്‌ലിംകൾക്ക് വെള്ളം ലഭ്യമാക്കാൻ ഉസ്മാൻ (റ) വാങ്ങിയ കിണർ ഏതാണ്?",o:["ബിഅ്റു റൂമ","സംസം","ബിഅ്റു ബദർ","ബിഅ്റു അലി"],a:0},
+{q:"ബിഅ്റു റൂമ ആരുടെ കൈവശമായിരുന്നു?",o:["ഒരു മുസ്‌ലിമിന്റെ","ഒരു രാജാവിന്റെ","ഒരു വ്യാപാരിയുടെ","ഒരു ജൂതന്റെ"],a:3},
+{q:"ബിഅ്റു റൂമ വാങ്ങിയ ഉസ്മാൻ (റ) അത് ആർക്കാണ് ദാനം ചെയ്തത്?",o:["തന്റെ കുടുംബത്തിന്","മുസ്‌ലിംകൾക്ക്","കച്ചവടക്കാർക്ക്","യാത്രക്കാർക്ക് മാത്രം"],a:1},
+{q:"മസ്ജിദുന്നബവിയുടെ വിപുലീകരണത്തിനായി സ്ഥലം വാങ്ങി നൽകിയ സ്വഹാബി ആരാണ്?",o:["ഉമർ (റ)","അബൂബക്കർ (റ)","ഉസ്മാൻ (റ)","അലി (റ)"],a:2},
+{q:"തബൂക്ക് യുദ്ധത്തിനുള്ള സൈന്യത്തെ സജ്ജമാക്കാൻ ഉസ്മാൻ (റ) എത്ര ഒട്ടകങ്ങളാണ് സംഭാവന ചെയ്തത്?",o:["940","500","1000","600"],a:0},
+{q:"തബൂക്ക് യുദ്ധത്തിനായി ഉസ്മാൻ (റ) സംഭാവന ചെയ്ത കുതിരകളുടെ എണ്ണം എത്രയായിരുന്നു?",o:["40","50","100","60"],a:3},
+{q:"തബൂക്ക് യുദ്ധത്തിനായി ഉസ്മാൻ (റ) എത്ര സ്വർണനാണയങ്ങളാണ് സംഭാവന ചെയ്തത്?",o:["500","1000","2000","3000"],a:1},
+{q:"ഉസ്മാൻ (റ) യുടെ ഭരണകാലത്ത് നാവികസേന രൂപീകരിക്കാൻ അനുമതി തേടിയ സിറിയയിലെ ഗവർണർ ആരായിരുന്നു?",o:["അബൂ ഉബൈദ (റ)","അമർ ബിൻ ആസ് (റ)","മുആവിയ (റ)","ഖാലിദ് ബിൻ വലീദ് (റ)"],a:2},
+{q:"ഉസ്മാൻ (റ) യുടെ ഭരണകാലത്ത് ഹിജ്റ 28-ൽ നാവികസേന കീഴടക്കിയ ദ്വീപ് ഏതാണ്?",o:["സൈപ്രസ്","സിസിലി","ക്രീറ്റ്","മാൾട്ട"],a:0},
+{q:"ഹിജ്റ 28-ൽ നാവികസേനയ്ക്ക് നേതൃത്വം നൽകിയത് ആരായിരുന്നു?",o:["മുആവിയ (റ)","അമർ ബിൻ ആസ് (റ)","അബ്ദുല്ലാഹിബ്നു മസ്ഊദ് (റ)","അബ്ദുല്ലാഹിബ്നു ഖൈസ്"],a:3},
+{q:"ഹിജ്റ 34-ൽ റോമൻ നാവികസേനയുമായി നടന്ന യുദ്ധം ഏത് പേരിലാണ് അറിയപ്പെടുന്നത്?",o:["ബദർ യുദ്ധം","ദാത്തുസ്സവാരി യുദ്ധം","ഉഹ്ദ് യുദ്ധം","ഖന്ദഖ് യുദ്ധം"],a:1},
+{q:"ദാത്തുസ്സവാരി യുദ്ധം നടന്നത് ഏത് വർഷമാണ്?",o:["ഹിജ്റ 28","ഹിജ്റ 30","ഹിജ്റ 34","ഹിജ്റ 35"],a:2},
+{q:"ഉസ്മാൻ (റ) ഏത് ഹിജ്റ വർഷത്തിലാണ് വധിക്കപ്പെട്ടത്?",o:["ഹിജ്റ 35","ഹിജ്റ 23","ഹിജ്റ 28","ഹിജ്റ 40"],a:0},
+{q:"ഉസ്മാൻ (റ) വധിക്കപ്പെടുമ്പോൾ അദ്ദേഹത്തിന് എത്ര വയസ്സായിരുന്നു?",o:["60","70","75","82"],a:3},
+{q:"ഉസ്മാൻ (റ) എത്ര വർഷമാണ് ഖലീഫയായി ഭരണം നടത്തിയത്?",o:["10 വർഷം","12 വർഷം","8 വർഷം","15 വർഷം"],a:1}
+];
+let level=0, inLevel=0, score=0, mistakes=0, locked=false;
+const $=id=>document.getElementById(id);
+function show(id){['intro','game','message','end'].forEach(x=>$(x).classList.toggle('hidden',x!==id));}
+function reset(){level=0;inLevel=0;score=0;mistakes=0;locked=false;show('game');render();}
+function render(){locked=false;const idx=level*5+inLevel;const q=questions[idx];$('levelPill').textContent=`ലെവൽ ${level+1} / 5`;$('score').textContent=score;$('mistakes').textContent=`❌ തെറ്റുകൾ: ${mistakes} / 3`;$('questionCount').textContent=`ചോദ്യം ${idx+1} / 25`;$('levelCount').textContent=`ഈ ലെവൽ: ${inLevel+1} / 5`;$('qnum').textContent=`ചോദ്യം ${idx+1}`;$('question').textContent=q.q;$('progressBar').style.width=`${(idx/25)*100}%`;$('feedback').className='feedback';$('feedback').textContent='';$('statusText').textContent='ശരിയുത്തരം തിരഞ്ഞെടുത്തോളൂ.';$('nextBtn').disabled=true;$('nextBtn').textContent=inLevel===4?(level===4?'ഫലം കാണാം':'ലെവൽ പൂർത്തിയാക്കാം'):'അടുത്തത് →';$('options').innerHTML='';q.o.forEach((opt,i)=>{const b=document.createElement('button');b.className='option';b.innerHTML=`<span class="letter">${'ABCD'[i]}</span><span>${opt}</span>`;b.addEventListener('click',()=>choose(i));$('options').appendChild(b)});document.querySelectorAll('.level').forEach((el,i)=>{el.className='level'+(i===level?' active':i<level?' done':'')});}
+function choose(i){if(locked)return;locked=true;const q=questions[level*5+inLevel];const buttons=[...$('options').children];buttons.forEach(b=>b.disabled=true);const fb=$('feedback');if(i===q.a){score++;buttons[i].classList.add('correct');fb.textContent='ശരിയുത്തരം! അഭിനന്ദനങ്ങൾ! 🎉';fb.className='feedback show good';}else{mistakes++;buttons[i].classList.add('wrong');buttons[q.a].classList.add('correct');fb.textContent=`ഉത്തരം തെറ്റി. ശരിയുത്തരം: ${q.o[q.a]}`;fb.className='feedback show bad';} $('score').textContent=score;$('mistakes').textContent=`❌ തെറ്റുകൾ: ${mistakes} / 3`;$('statusText').textContent=mistakes>=3?'ഈ ലെവലിൽ മൂന്ന് തെറ്റുകൾ ആയി.':'ഉത്തരം രേഖപ്പെടുത്തി.';$('nextBtn').disabled=false;}
+function next(){if(!locked)return;if(mistakes>=3){gameOver();return;}if(inLevel<4){inLevel++;render();return;}if(level<4){$('messageEmoji').textContent='🎉';$('messageTitle').textContent='അഭിനന്ദനങ്ങൾ, അടുത്ത ലെവലിലേക്കു പോകാം';$('messageText').textContent=`ലെവൽ ${level+1} വിജയകരമായി പൂർത്തിയാക്കി! ഇതുവരെ ${score} പോയിന്റുകൾ നേടി.`;$('messageBtn').textContent='അടുത്ത ലെവലിലേക്ക് →';$('messageBtn').onclick=()=>{level++;inLevel=0;mistakes=0;show('game');render()};show('message');}else{finish();}}
+function gameOver(){ $('endEmoji').textContent='💔';$('endTitle').textContent='ക്വിസ് ഔട്ട്!';$('endText').textContent=`ഈ ലെവലിൽ മൂന്ന് ചോദ്യങ്ങൾക്ക് തെറ്റായ ഉത്തരം നൽകി. നിങ്ങൾക്ക് ${score} പോയിന്റുകൾ ലഭിച്ചു. വീണ്ടും തുടക്കം മുതൽ ശ്രമിക്കാം!`;$('restartBtn').textContent='വീണ്ടും തുടക്കം മുതൽ കളിക്കാം 🔄';show('end');}
+function finish(){ $('endEmoji').textContent='🏆';$('endTitle').textContent='അഭിനന്ദനങ്ങൾ! എല്ലാ ലെവലുകളും പൂർത്തിയാക്കി!';$('endText').textContent=`നിങ്ങൾ 5 ലെവലുകളും വിജയകരമായി പൂർത്തിയാക്കി. ആകെ ${score} / 25 പോയിന്റുകൾ നേടി. മികച്ച പ്രകടനം!`;$('restartBtn').textContent='വീണ്ടും കളിക്കാം 🔄';show('end');}
+$('startBtn').onclick=reset;$('nextBtn').onclick=next;$('restartBtn').onclick=()=>{show('intro')};
+</script>
+</body>
+</html>
